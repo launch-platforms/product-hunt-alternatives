@@ -2,7 +2,7 @@
 
 The best Product Hunt alternatives for launching a startup or SaaS product, compared by **Domain Rating (DR)**, **cost**, **link type** (dofollow or nofollow) and **who each platform suits**.
 
-**Last verified: 2026-10-28.** DR comes from Ahrefs and is refreshed automatically every month. Link types come from live listings we checked; platforms change them, so inspect a current listing before you count on one.
+**Last verified: 2026-10-31.** DR comes from Ahrefs and is refreshed automatically every month. Link types come from live listings we checked; platforms change them, so inspect a current listing before you count on one.
 
 > Full guide with a write-up of every platform: **[Best Product Hunt alternatives](https://discoverlaunches.com/alternatives/product-hunt)**
 
@@ -16,13 +16,13 @@ Product Hunt (DR 91) is still the biggest launch day on the internet. It is also
 |---|---|---|---|---|---|
 | [Hacker News (Show HN)](https://news.ycombinator.com/show) | 91 | Community post | Free | Check a live listing | Developer tools and technically interesting products |
 | [G2](https://www.g2.com) | 91 | Software review marketplace | Free profile, paid plans | Dofollow | B2B SaaS with paying customers who will leave reviews |
-| [Startup Fame](https://startupfa.me) | 85 | Directory with a review and alternatives page per product | Freemium | Nofollow (free) | A product page that can rank for "[product] review" |
 | [Fazier](https://fazier.com) · [compare](https://discoverlaunches.com/alternatives/fazier) | 84 | Launch board with a leaderboard and badges | Free, paid boosts | Dofollow | One of the highest-DR dofollow links a new product can get |
+| [Startup Fame](https://startupfa.me) | 84 | Directory with a review and alternatives page per product | Freemium | Nofollow (free) | A product page that can rank for "[product] review" |
 | [Indie Hackers](https://www.indiehackers.com) · [compare](https://discoverlaunches.com/alternatives/indie-hackers) | 82 | Founder community: posts and product pages | Free | Check a live listing | Feedback and advice from bootstrapped founders |
 | [SaaSHub](https://www.saashub.com) | 81 | Software directory built around alternatives | Free | Dofollow | Long-term visibility with buyers searching "alternatives to X" |
 | [Peerlist](https://peerlist.io) · [compare](https://discoverlaunches.com/alternatives/peerlist) | 78 | Weekly Launchpad on a network for builders | Free for members | Check a live listing | Makers who already have a Peerlist profile and network |
 | [BetaList](https://betalist.com) · [compare](https://discoverlaunches.com/alternatives/betalist) | 77 | Pre-launch startup listings | Free with a queue, paid to skip it | Check a live listing | Collecting early signups and beta testers before launch |
-| [Uneed](https://www.uneed.best) · [compare](https://discoverlaunches.com/alternatives/uneed) | 76 | Daily launches, top 3 win badges | Free waiting line, paid fast-track | Dofollow | A second launch with a dofollow link and an active maker crowd |
+| [Uneed](https://www.uneed.best) · [compare](https://discoverlaunches.com/alternatives/uneed) | 77 | Daily launches, top 3 win badges | Free waiting line, paid fast-track | Dofollow | A second launch with a dofollow link and an active maker crowd |
 | [LaunchIgniter](https://launchigniter.com) | 75 | Launch platform with a page per launch | Freemium | Nofollow (ugc) | An extra launch day the week after your main one |
 | [Open Launch](https://open-launch.com) | 71 | Open-source weekly launch board | Free | Check a live listing | Open-source and developer-friendly products |
 | [Tiny Startups](https://tinystartups.com) | 71 | Directory plus newsletter | Free | Dofollow | Small, bootstrapped software products |
